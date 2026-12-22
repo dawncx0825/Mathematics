@@ -6,7 +6,11 @@
 
 Select a project title to open its GitHub repository or an Erdős number to read the question.
 
-[Number theory](#number-theory) · [Graph theory](#graph-theory) · [Additive combinatorics](#additive-combinatorics) · [Extremal set theory](#extremal-set-theory) · [Random polynomials](#random-polynomials) · [Discrete geometry](#discrete-geometry) · [Arithmetic geometry](#arithmetic-geometry)
+[Number theory](#number-theory) · [Graph theory](#graph-theory) · [Additive combinatorics](#additive-combinatorics)
+
+[Extremal set theory](#extremal-set-theory) · [Random polynomials](#random-polynomials)
+
+[Discrete geometry](#discrete-geometry) · [Arithmetic geometry](#arithmetic-geometry)
 
 ## Number theory
 
